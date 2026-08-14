@@ -3,7 +3,7 @@ import numpy as np
 # ##question 1
 # arr = [1,1,2,2,2,3,3,4,5,6,7,8,8,9,10,9,10,12]
 # print(arr)
-
+#
 # ##question 2
 # count = 0
 
