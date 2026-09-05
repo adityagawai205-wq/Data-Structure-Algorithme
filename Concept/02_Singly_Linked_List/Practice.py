@@ -1,3 +1,6 @@
+import Numpy
+
+
 class Node:
 
   def __init__(self, data):
@@ -94,9 +97,7 @@ class SinglyLinkedList:
     while current:
       elements.append(str(current.data))
       current = current.next
-    print(" -> ".join(elements) if elements else "Empty list")
-
-
+    return " -> ".join(elements) if elements else "Empty list"
 
 obj = SinglyLinkedList()
 
@@ -111,3 +112,4 @@ obj.diplayLL()
 
 print(obj.search(50))
 print(obj.get(3))
+print(obj.diplayLL())
