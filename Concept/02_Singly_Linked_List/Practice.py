@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 
+=======
+import Numpy
+>>>>>>> d0613ed3acccb0262cf6c33dc6393f58318a52c8
 
 
 class Node:
