@@ -23,7 +23,7 @@ class SinglyLinkedList:
             elements.append(str(current.data))
             current = current.next
 
-        return elements
+        return " -> ".join(elements) if elements else "None"
 
         
 
